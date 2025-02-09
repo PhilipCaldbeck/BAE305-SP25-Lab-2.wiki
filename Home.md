@@ -5,8 +5,21 @@ Welcome to the BAE305-SP25-Lab-2 wiki!
 * 10 February 2025
 # Summary
 ## Materials
+* Resistors
+   * 1kΩ
+   * x2 of 2.2kΩ
+   * 5.1kΩ
+   * 4.7kΩ
+   * 6.8kΩ
+   * 15kΩ
+   * 220kΩ
 # Assembly Procedure
 ## Test Equipment
+* A digital Multimeter
+* A DC Power Supply
+* A soldering Station
+    * A small piece of solder
+* Solder Protoboard
 ## Test Procedures
 # Results
 # Discussion
