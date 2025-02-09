@@ -22,6 +22,18 @@ Welcome to the BAE305-SP25-Lab-2 wiki!
 * Solder Protoboard
 ## Test Procedures
 # Results
+| Resistor Colors | Given Value (Ω) | Measured Value (Ω) |
+| :---------------: | :-----------: | :--------------: |
+| Brown, Black, Red, Gold | 1k | 0.981k | 
+| Red, Red, Red, Gold | 2.2k | 2.168k |
+| Red, Red, Red, Gold | 2.2k | 2.172k |
+| Green, Brown, Red, Gold | 5.1k | 5.031k | 
+| Yellow, Purple, Red, Gold | 4.7k | 4.650k |
+| Blue, Grey, Red, Gold | 6.8k | 6.75k |
+| Brown, Green, Orange, Gold | 15k | 14.72k |
+| Red, Red, Yellow, Gold | 220k | 217.9 |
+
+Table 1: Measured values of each resistor used in the lab. 
 # Discussion
 ### Discussion Question 1
 ### Discussion Question 2
