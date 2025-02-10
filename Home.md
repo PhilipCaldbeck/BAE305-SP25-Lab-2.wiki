@@ -34,6 +34,14 @@ Welcome to the BAE305-SP25-Lab-2 wiki!
 | Red, Red, Yellow, Gold | 220k | 217.9 |
 
 Table 1: Measured values of each resistor used in the lab. 
+
+| Resistor | Voltage Drop | Current in Circuit | 
+| :--------: | :------------: | :------------------: |
+| 1kΩ | 1.2 V | 1.23 mA |
+| 2.2kΩ | 2.652 V | 1.23 mA | 
+| 5.1kΩ | 6.152 V | 1.23 mA | 
+
+Table 2: Series Circuit values
 # Discussion
 ### Discussion Question 1
 ### Discussion Question 2
