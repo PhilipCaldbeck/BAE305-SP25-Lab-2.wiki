@@ -35,9 +35,9 @@ Understanding the complexities of complicated circuitry starts with an understan
 * Connect the circuit to the power source.
 * Repeat these steps for the circuit shown in **Figure 3**.
 ![](https://github.com/PhilipCaldbeck/BAE305-SP25-Lab-2/blob/main/figure%202.png)
-**Figure 2**
+**Figure 2: Parallel circuit including R5**
 ![](https://github.com/PhilipCaldbeck/BAE305-SP25-Lab-2/blob/main/IMG_3501.jpg)
-**Figure 3**
+**Figure 3: Parallel circuit with R5 removed**
 
 ## Test Equipment
 * A digital Multimeter
