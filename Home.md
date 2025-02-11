@@ -109,6 +109,8 @@ Table 7: Thevenin-Norton Equivalents
 
 # Discussion
 ### Discussion Question 1
+How much power does each resistor dissipate? Each branch? Total
+power? Is the power in equal to the power out?
 For how much power each resistor and branch dissipates, refer to Table 6
 ### Discussion Question 2
 The ITH value is not equal to the IL value. The Norton current isn't equal to the load current because the ITH > IL. In order for IL to be equal to ITH, it would require a short circuit placed across the output terminals. The values calculated are 0.489 mA > 0.440 mA.
