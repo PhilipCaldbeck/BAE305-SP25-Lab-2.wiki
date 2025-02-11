@@ -18,7 +18,7 @@ Understanding the complexities of complicated circuitry starts with an understan
    * 15kΩ
    * 220kΩ
 # Assembly Procedure
-Part 1: Series Circuit
+### Part 1: Series Circuit
 * Clear the work area of any flammable or ignitable materials and familiarize yourself with the location of the nearest fire extinguisher. 
 * Apply PPE including, but not limited to, safety glasses, closed toed shoes, longsleeve shirt, and a respirator/extraction fan if needed.
 * Collect a soldering iron, solder wire, solder protoboard, and a 1 kΩ, 2.2 kΩ, and 5.1 kΩ resistor.
