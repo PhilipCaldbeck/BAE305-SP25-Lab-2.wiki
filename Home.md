@@ -33,8 +33,8 @@ Part 2: Parallel Circuit
 ## Test Equipment
 * A digital Multimeter
 * A DC Power Supply
-* A soldering Station
-    * A small piece of solder
+* A Soldering Iron
+    * A roll of solder wire
 * Solder Protoboard
 ## Test Procedures
 # Results
@@ -51,7 +51,6 @@ Part 2: Parallel Circuit
 
 Table 1: Measured values of each resistor used in the lab. 
 
-
 | Resistor | Voltage Drop | Current in Circuit | 
 | :--------: | :------------: | :------------------: |
 | 1kΩ | 1.2 V | 1.23 mA |
@@ -60,14 +59,12 @@ Table 1: Measured values of each resistor used in the lab.
 
 Table 2: Series Circuit values
 
-
 | | Measured|
 |:--:|:--:|
 |VL (Voltage across R5/RL) | 3.548 V |
 | IL (Current through R5/RL) | 1.62 mA |
 
 Table 3: Parallel Circuit, measure load voltage and current
-
 
 | Current| Measured Currents| Calculated Currents|
 |:--:|:--:|:--:|
@@ -77,7 +74,6 @@ Table 3: Parallel Circuit, measure load voltage and current
 
 Table 4: Currents Comparison
 
-
 | Voltage | Measured Magnitude | Calculated Voltage |
 | :---: | :---: | :---: |
 | V1 | 2.306 V | 2.30 V |
@@ -86,7 +82,6 @@ Table 4: Currents Comparison
 | V4 (same as V5) | 9.69 V | 9.70 V |
 
 Table 5: Parallel Circuit Voltage Comparisons
-
 
 | Power Dissipated by: | Value |
 |:--:|:--:|
@@ -101,7 +96,6 @@ Table 5: Parallel Circuit Voltage Comparisons
 | Power in | 5.868 mW |
 
 Table 6: Calculated Power Values for the Parallel Circuit
-
 
 | |Calculated |
 |:--:| :----: |
@@ -123,4 +117,8 @@ power? Is the power in equal to the power out?
 Does ITH = IL?
 
 * The ITH value is not equal to the IL value. The Norton current isn't equal to the load current because the ITH > IL. In order for IL to be equal to ITH, it would require a short circuit placed across the output terminals. The values calculated are 0.489 mA > 0.440 mA.
+
 # Conclusion
+This lab featured several concepts and skills of importance to both analyzing circuits and building them. On the practical side, we were able to develop skills in soldering. This lab allowed us to practice this important skill in a controlled environment and do so with a simple circuit. We will certainly expand upon this skill later in the semester once we begin fabricating our projects, so developing this skill now is crucial.
+
+On the theory side, we were able to 
