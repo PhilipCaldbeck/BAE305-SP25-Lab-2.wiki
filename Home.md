@@ -46,6 +46,17 @@ Table 2: Series Circuit values
 ### Discussion Question 1
 ### Discussion Question 2
 ### Discussion Question 3
+| | Power Values |
+|:--:|:--:|
+|P supply| 21.56 mW |
+|P R1 | 15.165 mW |
+|P R2 | 0.1811 mW |
+|P R3 | 0.3994 mW |
+| P R4 | 0.05752 mW |
+| P R5 | 5.752 mW |
+| P total | 21.56 mW |
+
+Yes, the power delivered by the power supply is equal to the total power dissipated.
 ### Discussion Question 4
 | | Measured | Calculated |
 |:--:| :----: | :----: |
