@@ -83,11 +83,13 @@ Table 4: Currents Comparison
 
 Table 5: Parallel Circuit Voltage Comparisons
 
-| | Measured | Calculated |
-|:--:| :----: | :----: |
-| VTH | | 9.7012 kV |
-| IN | | 0.39541 mA | 
-|RTH/RN | | 24.535 kΩ |
+| |Calculated |
+|:--:| :----: |
+| VTH | 9.7012 kV |
+| IN | 0.39541 mA | 
+|RTH | 24.535 kΩ |
+| VL | 0.969 V | 
+| IL | 0.440 mA |
 
 Table 6: Thevenin-Norton Equivalents
 
