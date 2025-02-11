@@ -4,7 +4,8 @@ Welcome to the BAE305-SP25-Lab-2 wiki!
 * By: Philip Caldbeck & McKenzie Pickard
 * 10 February 2025
 # Summary
-Understanding the complexities of complicated circuitry starts with an understanding of the fundamentals. In this lab, our group explored concepts within electrical circuit analysis using theories of superposition as well as Norton's and Thevenin's theories. To do so, we used our existing understanding of three basic laws: Kirchoff's Voltage Law (KVL), Kirchoff's Current Law (KCL), and Ohm's Law. Our group created a cricuit using a soldering iron with multiple resistors in series and a prototype circuit of parallel resistors. These two circuits served as the base on which we conducted the entire lab procedure.
+Understanding the complexities of complicated circuitry starts with an understanding of the fundamentals. In this lab, our group explored concepts within electrical circuit analysis using theories of superposition as well as Norton's and Thevenin's theories. To do so, we used our existing understanding of three basic laws: Kirchoff's Voltage Law (KVL), Kirchoff's Current Law (KCL), and Ohm's Law. Our group created a cricuit using a soldering iron with multiple resistors in series and a prototype circuit of parallel resistors. These two circuits served as the base on which we conducted the entire lab procedure. We were able to use these circuits to compare our measured and calculated values for the currents and voltages and verify that KVL, KCL, and the principles of superposition hold true. 
+
 
 ## Materials
 * Safety Goggles
