@@ -47,4 +47,9 @@ Table 2: Series Circuit values
 ### Discussion Question 2
 ### Discussion Question 3
 ### Discussion Question 4
+| | Measured | Calculated |
+|:--:| :----: | :----: |
+| VTH | | 9.7012 kV |
+| IN | | 0.39541 mA | 
+|RTH/RN | | 24.535 kΩ |
 # Conclusion
