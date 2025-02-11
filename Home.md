@@ -28,7 +28,8 @@ Part 1: Series Circuit
 
 ![Series Circuit Soldered Breadboard](https://github.com/PhilipCaldbeck/BAE305-SP25-Lab-2/blob/main/IMG_3499.jpg?raw=true)
 **Figure 1: Resistors in Series Circuit**
-Part 2: Parallel Circuit
+
+## Part 2: Parallel Circuit
 * Remove unnecessary parts or equipment from the work area and collect a prototyping breadboard, a 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ, and a 2.2 kΩ resistor.
 * Arrange the resistors as shown in **Figure 2**.
 * Connect the circuit to the power source.
