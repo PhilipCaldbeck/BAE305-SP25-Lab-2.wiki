@@ -76,10 +76,10 @@ Table 4: Currents Comparison
 
 | Voltage | Measured Magnitude | Calculated Voltage |
 | :---: | :---: | :---: |
-| V1 | 2.306 V | 8.286 V |
-| V2 | 3.043 V | 1.1096 V|
-| V3 | 6.64 V | 2.448 V |
-| V4 (same as V5) | 9.69 V | 3.557 V |
+| V1 | 2.306 V | 2.30 V |
+| V2 | 3.043 V | 3.03 V|
+| V3 | 6.64 V | 6.68 V |
+| V4 (same as V5) | 9.69 V | 9.70 V |
 
 Table 5: Parallel Circuit Voltage Comparisons
 
