@@ -123,4 +123,12 @@ Does ITH = IL?
 # Conclusion
 This lab featured several concepts and skills of importance to both analyzing circuits and building them. On the practical side, we were able to develop skills in soldering. This lab allowed us to practice this important skill in a controlled environment and do so with a simple circuit. We will certainly expand upon this skill later in the semester once we begin fabricating our projects, so developing this skill now is crucial.
 
-On the theory side, we were able to 
+On the theory side, we were able to confirm the validity of Kirchoff's current and voltage laws. Using values from **Table 5**, consider the following two loops: 
+The first loop, which consists of a 12V power source, V1 (voltage across R1), V2 (voltage across R2) , and V3 (voltage across R3), yields approximately: 0V = -12V + 2.306V + 3.043V + 6.64V. A similar analysis using the calculated values yields approximately the same result.
+
+The second loop, which consists of a 12V power source, V1, and V4 (voltage across R4), yields approximately:
+0V = -12V + 2.306V + 9.69V. Using the calculated values for V1 and V4 yields approximately the same result.
+
+Thus, our measured values confirm KVL.
+
+In addition, our values for current
