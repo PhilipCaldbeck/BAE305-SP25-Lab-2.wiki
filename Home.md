@@ -16,6 +16,7 @@ Understanding the complexities of complicated circuitry starts with an understan
    * 15kΩ
    * 220kΩ
 # Assembly Procedure
+Part 1: Series Circuit
 ## Test Equipment
 * A digital Multimeter
 * A DC Power Supply
