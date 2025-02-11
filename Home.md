@@ -42,10 +42,15 @@ Table 1: Measured values of each resistor used in the lab.
 | 5.1kΩ | 6.152 V | 1.23 mA | 
 
 Table 2: Series Circuit values
-# Discussion
-### Discussion Question 1
-### Discussion Question 2
-### Discussion Question 3
+
+| | Measured | Calculated |
+|:--:| :----: | :----: |
+| VTH | | 9.7012 kV |
+| IN | | 0.39541 mA | 
+|RTH/RN | | 24.535 kΩ |
+
+Table 3: Thevenin-Norton Equivalents
+
 | | Power Values |
 |:--:|:--:|
 |P supply| 21.56 mW |
@@ -56,11 +61,14 @@ Table 2: Series Circuit values
 | P R5 | 5.752 mW |
 | P total | 21.56 mW |
 
-Yes, the power delivered by the power supply is equal to the total power dissipated.
+Table 4: Calculated Power Values of the Parallel Circuit
+# Discussion
+### Discussion Question 1
+
+### Discussion Question 2
+
+### Discussion Question 3
+Yes, the power delivered by the power supply is equal to the total power dissipated. *Refer to Table 4 to see the values calculated.
 ### Discussion Question 4
-| | Measured | Calculated |
-|:--:| :----: | :----: |
-| VTH | | 9.7012 kV |
-| IN | | 0.39541 mA | 
-|RTH/RN | | 24.535 kΩ |
+The calculated values are ..... *Refer to Table 3 to see the measured Thevenin-Norton Values.
 # Conclusion
