@@ -22,7 +22,15 @@ Part 1: Series Circuit
 * Collect a soldering iron, solder wire, solder protoboard, and a 1 kΩ, 2.2 kΩ, and 5.1 kΩ resistor.
 * Begin by arranging the resistors in series as shown in **Figure X**
 * Carefully bond the resistors to the solder protoboard using the soldering iron and the solder wire.
-* Once complete, unplug the soldering iron and remove it from the workstation. Allow the newly created circuit to cool completely before attempting to mvoe it.
+* Once complete, unplug the soldering iron and remove it from the workstation. Allow the newly created circuit to cool completely before attempting to move it.
+
+move it.
+
+Part 2: Parallel Circuit
+* Remove unneccesary parts or equipment from the work area and collect a prototyping breadboard, a 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ, and a 2.2 kΩ resistor.
+* Arrange the resistors as shown in **Figure 2**.
+* Connect the circuit
+
 ## Test Equipment
 * A digital Multimeter
 * A DC Power Supply
