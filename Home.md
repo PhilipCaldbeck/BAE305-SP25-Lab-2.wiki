@@ -34,7 +34,7 @@ Understanding the complexities of complicated circuitry starts with an understan
 * Arrange the resistors as shown in **Figure 2**.
 * Connect the circuit to the power source.
 * Repeat these steps for the circuit shown in **Figure 3**.
-
+![](https://github.com/PhilipCaldbeck/BAE305-SP25-Lab-2/blob/main/IMG_3501.jpg)
 
 
 ## Test Equipment
