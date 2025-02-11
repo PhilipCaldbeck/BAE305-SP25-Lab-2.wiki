@@ -51,6 +51,7 @@ Part 2: Parallel Circuit
 
 Table 1: Measured values of each resistor used in the lab. 
 
+
 | Resistor | Voltage Drop | Current in Circuit | 
 | :--------: | :------------: | :------------------: |
 | 1kΩ | 1.2 V | 1.23 mA |
@@ -59,12 +60,14 @@ Table 1: Measured values of each resistor used in the lab.
 
 Table 2: Series Circuit values
 
+
 | | Measured|
 |:--:|:--:|
 |VL (Voltage across R5/RL) | 3.548 V |
 | IL (Current through R5/RL) | 1.62 mA |
 
 Table 3: Parallel Circuit, measure load voltage and current
+
 
 | Current| Measured Currents| Calculated Currents|
 |:--:|:--:|:--:|
@@ -74,6 +77,7 @@ Table 3: Parallel Circuit, measure load voltage and current
 
 Table 4: Currents Comparison
 
+
 | Voltage | Measured Magnitude | Calculated Voltage |
 | :---: | :---: | :---: |
 | V1 | 2.306 V | 2.30 V |
@@ -82,6 +86,7 @@ Table 4: Currents Comparison
 | V4 (same as V5) | 9.69 V | 9.70 V |
 
 Table 5: Parallel Circuit Voltage Comparisons
+
 
 | Power Dissipated by: | Value |
 |:--:|:--:|
@@ -96,6 +101,7 @@ Table 5: Parallel Circuit Voltage Comparisons
 | Power in | 5.868 mW |
 
 Table 6: Calculated Power Values for the Parallel Circuit
+
 
 | |Calculated |
 |:--:| :----: |
