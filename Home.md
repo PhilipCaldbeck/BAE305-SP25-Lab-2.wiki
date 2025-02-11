@@ -109,9 +109,5 @@ Table 7: Calculated Power Values of the Parallel Circuit
 ### Discussion Question 1
 
 ### Discussion Question 2
-
-### Discussion Question 3
-Yes, the power delivered by the power supply is equal to the total power dissipated. *Refer to Table 4 to see the values calculated.
-### Discussion Question 4
-The calculated values are ..... *Refer to Table 3 to see the measured Thevenin-Norton Values.
+The ITH value is not equal to the IL value. The Norton current isn't equal to the load current because the ITH > IL. In order for IL to be equal to ITH, it would require a short circuit placed across the output terminals. The values calculated are 0.489 mA > 0.440 mA.
 # Conclusion
