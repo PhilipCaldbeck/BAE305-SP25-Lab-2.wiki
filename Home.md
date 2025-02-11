@@ -59,6 +59,14 @@ Table 2: Series Circuit values
 
 Table 3: Parallel Circuit, measure load voltage and current
 
+| Current| Measured Currents| Calculated Currents|
+|:--:|:--:|:--:|
+|I1 (IR2) | 2.57 mA | 0.489 mA|
+|I2 (IR2) | 0.48 mA | 0.445 mA|
+|I3 (IR4) | 0.48 mA | 0.0441 mA|
+
+Table 4: Currents Comparison
+
 | Voltage | Measured Magnitude | Calculated Voltage |
 | :---: | :---: | :---: |
 | V1 | 2.306 V | 8.286 V |
@@ -66,7 +74,7 @@ Table 3: Parallel Circuit, measure load voltage and current
 | V3 | 6.64 V | 2.448 V |
 | V4 (same as V5) | 9.69 V | 3.557 V |
 
-Table 4: Parallel Circuit Voltage Comparisons
+Table 5: Parallel Circuit Voltage Comparisons
 
 | | Measured | Calculated |
 |:--:| :----: | :----: |
@@ -74,7 +82,7 @@ Table 4: Parallel Circuit Voltage Comparisons
 | IN | | 0.39541 mA | 
 |RTH/RN | | 24.535 kΩ |
 
-Table 5: Thevenin-Norton Equivalents
+Table 6: Thevenin-Norton Equivalents
 
 | | Power Values |
 |:--:|:--:|
@@ -86,7 +94,7 @@ Table 5: Thevenin-Norton Equivalents
 | P R5 | 5.752 mW |
 | P total | 21.56 mW |
 
-Table 6: Calculated Power Values of the Parallel Circuit
+Table 7: Calculated Power Values of the Parallel Circuit
 
 # Discussion
 ### Discussion Question 1
