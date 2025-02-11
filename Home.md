@@ -43,13 +43,22 @@ Table 1: Measured values of each resistor used in the lab.
 
 Table 2: Series Circuit values
 
+| Voltage | Measured Magnitude | Calculated Voltage |
+| :---: | :---: | :---: |
+| V1 | 2.306 V | 8.286 V |
+| V2 | 3.043 V | 1.1096 V|
+| V3 | 6.64 V | 2.448 V |
+| V4 (same as V5) | 9.69 V | 3.557 V |
+
+Table 3: Parallel Circuit Voltage Comparisons
+
 | | Measured | Calculated |
 |:--:| :----: | :----: |
 | VTH | | 9.7012 kV |
 | IN | | 0.39541 mA | 
 |RTH/RN | | 24.535 kΩ |
 
-Table 3: Thevenin-Norton Equivalents
+Table 4: Thevenin-Norton Equivalents
 
 | | Power Values |
 |:--:|:--:|
@@ -61,7 +70,8 @@ Table 3: Thevenin-Norton Equivalents
 | P R5 | 5.752 mW |
 | P total | 21.56 mW |
 
-Table 4: Calculated Power Values of the Parallel Circuit
+Table 5: Calculated Power Values of the Parallel Circuit
+
 # Discussion
 ### Discussion Question 1
 
