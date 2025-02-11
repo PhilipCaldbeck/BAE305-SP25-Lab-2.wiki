@@ -118,7 +118,7 @@ Table 7: Thevenin-Norton Equivalents
 How much power does each resistor dissipate? Each branch? Total
 power? Is the power in equal to the power out?
 
-* For how much power each resistor and branch dissipates, refer to Table 6
+* For how much power each resistor and branch dissipates, refer to Table 6. The power in does equal the power out as 5.869 mW = 5.868 mW.
 ### Discussion Question 2
 Does ITH = IL?
 
