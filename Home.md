@@ -147,4 +147,4 @@ In addition, our values for current satisfy the junction rule (or Kirchoff's Cur
 
 Thus, our measured values confirm KCL.
 
-Unfortunately, an error during the measurement procedure does not allow use to compare our measured current values to the calculated values. We would need to repeat the current measurement to update these recorded values. The value of I1 = 2.57mA and I3 = 0.48mA does not make sense when compared to the calculated values.
+Unfortunately, an error during the measurement procedure does not allow us to compare our measured current values to the calculated values. We would need to repeat the current measurement to update these recorded values. The value of I1 = 2.57mA and I3 = 0.48mA does not make sense when compared to the calculated values.
