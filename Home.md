@@ -27,7 +27,7 @@ Part 1: Series Circuit
 * Once complete, unplug the soldering iron and remove it from the workstation. Allow the newly created circuit to cool completely before attempting to move it.
 
 Part 2: Parallel Circuit
-* Remove unneccesary parts or equipment from the work area and collect a prototyping breadboard, a 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ, and a 2.2 kΩ resistor.
+* Remove unnecessary parts or equipment from the work area and collect a prototyping breadboard, a 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ, and a 2.2 kΩ resistor.
 * Arrange the resistors as shown in **Figure 2**.
 * Connect the circuit to the power source.
 * Repeat these steps for the circuit shown in **Figure 3**
