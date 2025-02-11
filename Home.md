@@ -83,6 +83,20 @@ Table 4: Currents Comparison
 
 Table 5: Parallel Circuit Voltage Comparisons
 
+| Power Dissipated by: | Value |
+|:--:|:--:|
+| R1 | 1.124 mW |
+| R2 | 1.347 mW |
+| R3 | 2.970 mW |
+| R4 | 0.428 mW |
+| Branch 1 | 1.124 mW |
+| Branch 2 | 4.317 mW |
+| Branch 3 | 0.428 mW |
+| Total Power Dissipated | 5.869 mW |
+| Power in | 5.868 mW |
+
+Table 6: Calculated Power Values for the Parallel Circuit
+
 | |Calculated |
 |:--:| :----: |
 | VTH | 9.7012 kV |
@@ -91,23 +105,11 @@ Table 5: Parallel Circuit Voltage Comparisons
 | VL | 0.969 V | 
 | IL | 0.440 mA |
 
-Table 6: Thevenin-Norton Equivalents
-
-| | Power Values |
-|:--:|:--:|
-|P supply| 21.56 mW |
-|P R1 | 15.165 mW |
-|P R2 | 0.1811 mW |
-|P R3 | 0.3994 mW |
-| P R4 | 0.05752 mW |
-| P R5 | 5.752 mW |
-| P total | 21.56 mW |
-
-Table 7: Calculated Power Values of the Parallel Circuit
+Table 7: Thevenin-Norton Equivalents
 
 # Discussion
 ### Discussion Question 1
-
+For how much power each resistor and branch dissipates, refer to Table 6
 ### Discussion Question 2
 The ITH value is not equal to the IL value. The Norton current isn't equal to the load current because the ITH > IL. In order for IL to be equal to ITH, it would require a short circuit placed across the output terminals. The values calculated are 0.489 mA > 0.440 mA.
 # Conclusion
