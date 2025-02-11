@@ -26,6 +26,8 @@ Part 1: Series Circuit
 * Carefully bond the resistors to the solder protoboard using the soldering iron and the solder wire.
 * Once complete, unplug the soldering iron and remove it from the workstation. Allow the newly created circuit to cool completely before attempting to move it.
 
+![Series Circuit Soldered Breadboard](https://github.com/PhilipCaldbeck/BAE305-SP25-Lab-2/blob/main/IMG_3499.jpg?raw=true)
+
 Part 2: Parallel Circuit
 * Remove unnecessary parts or equipment from the work area and collect a prototyping breadboard, a 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ, and a 2.2 kΩ resistor.
 * Arrange the resistors as shown in **Figure 2**.
