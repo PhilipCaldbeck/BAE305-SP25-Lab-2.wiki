@@ -39,6 +39,11 @@ Part 2: Parallel Circuit
     * A roll of solder wire
 * Solder Protoboard
 ## Test Procedures
+* When soldering the series circuit to the solder breadboard, make sure to solder it on the bottom side as it is neater and easier to do. It might also help to push down the resistors and cables so it is not all over the place.
+* To verify KVL, set the DMM to voltage mode, and measure the voltage drop across each resistor in the series circuit while making sure that the leads are properly connected.
+* To verify KCL, set the DMM to current mode and measure the current through each branch of the parallel circuit. 
+* To calculate Thevenin Equivalent Values, make sure R5 is removed from the circuit and that the voltage (VTH) and resistance (RTH) were calculated based on the open-circuit voltage and the short-circuit current measurements. 
+
 # Results
 | Resistor Colors | Given Value (Ω) | Measured Value (Ω) |
 | :---------------: | :-----------: | :--------------: |
