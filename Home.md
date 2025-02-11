@@ -136,4 +136,8 @@ The second loop, which consists of a 12V power source, V1, and V4 (voltage acros
 
 Thus, our measured values confirm KVL.
 
-In addition, our values for current
+In addition, our values for current satisfy the junction rule (or Kirchoff's Current Law). Using **Table 4**, we can see that our calculated values do align with the junction rule. Consider the following: I1 = I2 + I3, for which I1 = 0.489mA ≈ 0.445mA + 0.0441mA ≈ I1 + I3
+
+Thus, our measured values confirm KCL.
+
+Unfortunately, an error during the measurement procedure does not allow use to compare our measured current values to the calculated values. We would need to repeat the current measurement to update these recorded values. The value of I1 = 2.57mA and I3 = 0.48mA does not make sense when compared to the calculated values.
